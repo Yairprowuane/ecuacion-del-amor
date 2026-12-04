@@ -1,0 +1,249 @@
+* {
+  box-sizing: border-box;
+  user-select: none;
+}
+
+body {
+  margin: 0;
+  padding: 20px 14px;
+  background: radial-gradient(circle at top left, #2a0845 0%, #12041c 45%, #2b0924 100%);
+  color: #f8e8ff;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Contenedor cristal moderno con brillo morado-rosa */
+.tarjeta-principal {
+  width: 100%;
+  max-width: 540px;
+  background: rgba(24, 10, 36, 0.78);
+  backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(217, 70, 239, 0.35);
+  border-radius: 24px;
+  padding: 24px 22px;
+  box-shadow: 
+    0 20px 50px rgba(0, 0, 0, 0.65),
+    0 0 35px rgba(192, 38, 211, 0.2),
+    inset 0 0 20px rgba(244, 63, 94, 0.08);
+}
+
+.encabezado {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.subtitulo {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #e879f9;
+}
+
+/* Título con degradado morado a rosa */
+h1 {
+  margin: 4px 0 0 0;
+  font-size: 2.1rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #c084fc 0%, #e879f9 45%, #fb7185 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 12px rgba(232, 121, 249, 0.35));
+}
+
+.bloque-ecuaciones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.caja-formula {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(192, 132, 252, 0.2);
+  border-radius: 14px;
+  padding: 10px 14px;
+}
+
+.caja-viva {
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.12), rgba(244, 63, 94, 0.12));
+  border-color: rgba(244, 114, 182, 0.4);
+}
+
+.etiqueta {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #f472b6;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+/* Letras con degradado morado y rosa combinado */
+.texto-degradado {
+  font-family: 'Fira Code', monospace;
+  font-size: 1.05rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, #d8b4fe, #f472b6, #fda4af);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.texto-detalle {
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #e9d5ff;
+}
+
+.resaltado {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.82rem;
+  background: linear-gradient(90deg, #c084fc, #fb7185);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+
+.operacion-pasos {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.84rem;
+  line-height: 1.6;
+  background: linear-gradient(90deg, #e9d5ff 0%, #fbcfe8 50%, #fda4af 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  word-wrap: break-word;
+}
+
+.contenedor-canvas {
+  position: relative;
+  text-align: center;
+  margin: 12px 0;
+}
+
+canvas {
+  background: radial-gradient(circle at center, rgba(46, 16, 66, 0.7) 0%, rgba(15, 5, 24, 0.9) 100%);
+  border: 1.5px solid rgba(232, 121, 249, 0.3);
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.25);
+  max-width: 100%;
+  height: auto;
+  cursor: pointer;
+}
+
+.pista {
+  font-size: 0.78rem;
+  color: #d8b4fe;
+  opacity: 0.8;
+  margin-top: 6px;
+}
+
+.controles {
+  margin-top: 12px;
+  text-align: center;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  color: #f5d0fe;
+  margin-bottom: 8px;
+}
+
+#valor-a-badge {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  color: #ffffff;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.85rem;
+  margin-left: 4px;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 8px;
+  background: linear-gradient(90deg, #7e22ce, #db2777, #fb7185);
+  border-radius: 6px;
+  outline: none;
+  margin-bottom: 16px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fdf4ff;
+  border: 3px solid #d946ef;
+  box-shadow: 0 0 12px #ec4899;
+  cursor: pointer;
+}
+
+.botones {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+button {
+  background: linear-gradient(90deg, #9333ea 0%, #db2777 50%, #f43f5e 100%);
+  color: #ffffff;
+  border: none;
+  padding: 11px 24px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(219, 39, 119, 0.45);
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+
+button:hover {
+  box-shadow: 0 6px 25px rgba(232, 121, 249, 0.65);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+.btn-secundario {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(232, 121, 249, 0.4);
+  box-shadow: none;
+  font-weight: 400;
+}
+
+.btn-secundario:hover {
+  background: rgba(232, 121, 249, 0.18);
+  box-shadow: 0 0 15px rgba(232, 121, 249, 0.3);
+}
+
+.mensaje-final {
+  display: none;
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, rgba(147, 51, 234, 0.2), rgba(236, 72, 153, 0.2));
+  border: 1px solid rgba(244, 114, 182, 0.5);
+  border-radius: 16px;
+  animation: aparecer 0.6s ease forwards;
+}
+
+.mensaje-final p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  background: linear-gradient(90deg, #f3e8ff, #fbcfe8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

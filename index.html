@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecuación del Amor 💜💖</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Reproductor oculto (asegúrate de tener cancion.mp3 en la misma carpeta) -->
+  <audio id="musica" loop>
+    <source src="My moon my man.mpeg" type="audio/mpeg">
+  </audio>
+
+  <main class="tarjeta-principal">
+    <header class="encabezado">
+      <span class="subtitulo">Especialmente para ti</span>
+      <h1>Ecuación del Amor</h1>
+    </header>
+
+    <!-- Toda la operación matemática completa sin omitir pasos -->
+    <section class="bloque-ecuaciones">
+      <div class="caja-formula">
+        <span class="etiqueta">1. Función general</span>
+        <div class="texto-degradado formula-principal">
+          f(x) = x<sup>2/3</sup> + 0.9 &middot; &radic;(3.3 &minus; x<sup>2</sup>) &middot; sin(a &middot; &pi; &middot; x)
+        </div>
+      </div>
+
+      <div class="caja-formula">
+        <span class="etiqueta">2. Desglose algebraico</span>
+        <div class="texto-detalle">
+          &bull; Curva base: <span class="resaltado">x<sup>2/3</sup> = (x<sup>2</sup>)<sup>1/3</sup> = &#8731;(x<sup>2</sup>)</span><br>
+          &bull; Amplitud (Dominio -&radic;3.3 &le; x &le; &radic;3.3): <span class="resaltado">0.9 &middot; &radic;(3.3 &minus; x<sup>2</sup>)</span><br>
+          &bull; Oscilación interna: <span class="resaltado">sin(a &middot; &pi; &middot; x)</span>
+        </div>
+      </div>
+
+      <div class="caja-formula caja-viva">
+        <span class="etiqueta">3. Desarrollo paso a paso (evaluando x = 1.00)</span>
+        <div class="operacion-pasos" id="operacion-completa"></div>
+      </div>
+    </section>
+
+    <!-- Gráfica -->
+    <div class="contenedor-canvas">
+      <canvas id="lienzo" width="460" height="360"></canvas>
+      <div class="pista">✨ Toca el corazón para soltar destellos ✨</div>
+    </div>
+
+    <!-- Controles -->
+    <section class="controles">
+      <label for="slider-a">
+        Ajusta el valor de <strong>a</strong>: <span id="valor-a-badge">0.00</span>
+      </label>
+      <input type="range" id="slider-a" min="0" max="25" step="0.05" value="0">
+
+      <div class="botones">
+        <button id="btn-resolver">💜 Dibujar ecuación 💖</button>
+        <button id="btn-musica" class="btn-secundario">🎵 Música: Off</button>
+      </div>
+
+      <div class="mensaje-final" id="carta">
+        <p>
+          Hipoteticamente ni todas las matemáticas del mundo podrían calcular que te he amado 
+          en todos estos años que han pasado, en alguna parte del universo se creo esta ecuacion
+          que fue descubierta por mi y quise hacerla especialmente para ti. ♡ 
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body> 
+</html>
